@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background-image: url("https://dw2q8mfb3dci9.cloudfront.net/pub/media/magefan_blog/generative-ai-artificial-intelligence-art.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+ 
+.todo-box {
+  width: 360px;
+  background: #eef2f7;
+  border-radius: 20px;
+  padding: 25px;
+}
+
+.app-title {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333333;
+}
+
+.app-title span {
+  color: #ff4a4a;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  background: #eef2f7;
+  box-shadow: inset 3px 3px 6px rgba(0,0,0,0.15),
+              inset -3px -3px 6px rgba(255,255,255,0.8);
+}
+
+.input-group button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #4a6cff;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.input-group button:hover {
+  background: #364fc7;
+}
+
+#list {
+  list-style: none;
+}
+
+
+#list li {
+  background: #eef2f7;
+  margin-bottom: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow:
+    4px 4px 8px rgba(0,0,0,0.15),
+    -4px -4px 8px rgba(255,255,255,0.8);
+  transition: 0.3s;
+}
+
+#list li:hover {
+  transform: translateY(-2px);
+}
+
+
+#list li span {
+  cursor: pointer;
+  color: #333;
+  font-size: 15px;
+}
+
+
+#list li span.done {
+  text-decoration: line-through;
+  color: #999;
+}
+
+#list li button {
+  background: #ff6b6b;
+  border: none;
+  color: #fff;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#list li button:hover {
+  background: #fa5252;
+}
